@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dev-Detective | GitHub Case File Lookup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="case-board">
+
+  <header class="board-header">
+    <h1 class="case-title">DEV — DETECTIVE</h1>
+    <p class="case-subtitle">GITHUB CASE FILE LOOKUP UNIT</p>
+  </header>
+
+  <div class="mode-switch">
+    <button id="modeToggleBtn" class="link-btn">⇄ Switch to Battle Mode</button>
+  </div>
+
+ 
+  <section id="singleMode" class="mode-panel">
+    <div class="intake-form">
+      <label for="usernameInput" class="form-label">Subject GitHub Username</label>
+      <div class="input-row">
+        <input type="text" id="usernameInput" class="case-input" placeholder="e.g. Riya" autocomplete="off">
+        <button id="searchBtn" class="stamp-btn">INVESTIGATE</button>
+      </div>
+    </div>
+
+    <div id="singleResult" class="result-area"></div>
+  </section>
+
+ 
+  <section id="battleMode" class="mode-panel hidden">
+    <div class="intake-form battle-form">
+      <div class="battle-input-group">
+        <label for="usernameInputA" class="form-label">Username 1</label>
+        <input type="text" id="usernameInputA" class="case-input" placeholder="username one" autocomplete="off">
+      </div>
+      <span class="vs-label">VS</span>
+      <div class="battle-input-group">
+        <label for="usernameInputB" class="form-label">Username 2</label>
+        <input type="text" id="usernameInputB" class="case-input" placeholder="username two" autocomplete="off">
+      </div>
+    </div>
+    <div class="battle-btn-row">
+      <button id="battleBtn" class="stamp-btn">OPEN INVESTIGATION</button>
+    </div>
+
+    <div id="battleResult" class="result-area"></div>
+  </section>
+
+  <footer class="board-footer">
+    <p>Case files sourced live from the GitHub REST API.</p>
+  </footer>
+
+</div>
+
+<script src="utils.js"></script>
+<script src="api.js"></script>
+<script src="render.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
